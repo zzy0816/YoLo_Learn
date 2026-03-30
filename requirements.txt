@@ -1,0 +1,11 @@
+torch>=1.7.0
+opencv-python
+onnx>=1.8.0
+onnxruntime
+pandas
+tqdm
+seaborn
+ultralytics
+# 克隆YOLOv5官方库并安装依赖
+# git clone https://github.com/ultralytics/yolov5.git
+# cd python && pip install -r requirements.txt
